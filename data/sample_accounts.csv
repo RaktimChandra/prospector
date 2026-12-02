@@ -1,0 +1,13 @@
+account,industry,distributor_count,outlet_reach,markets,existing_sfa,revenue_usd_mn,notes,contact_name,contact_title,contact_email
+Northfield Foods,FMCG,820,310000,7,true,1450,"Announced a three-year digital transformation programme covering general trade distribution",Asha Menon,Chief Sales Officer,asha.menon@example.com
+Northfield Foods,FMCG,820,310000,7,true,1450,,Rahul Iyer,Head of Sales Operations,rahul.iyer@example.com
+Cordial Beverages Ltd.,Food and Beverage,460,145000,4,true,690,"Public target to double outlet reach; cited secondary sales visibility as the constraint",Marcus Oyelaran,Sales Transformation Lead,m.oyelaran@example.com
+Cordial Beverages Limited,Food and Beverage,460,,4,,690,,,,
+Palmgrove Personal Care,Personal Care,240,62000,3,false,310,"Expanding into modern trade; no SFA in place",Lina Haddad,National Sales Manager,lina.haddad@example.com
+Kestrel Confectionery,Confectionery,1150,520000,11,true,2100,"Named route to market as a board priority for the year",Tomas Reinholt,Chief Commercial Officer,t.reinholt@example.com
+Stonebridge Mills,Industrial Machinery,90,1200,2,false,180,"Looking at ERP consolidation",Priya Raghavan,IT Director,priya.r@example.com
+Verdant Dairy Co,FMCG,180,41000,2,false,95,"Regional player, mostly direct distribution",Samuel Addo,Sales Head,s.addo@example.com
+Harbour Snacks,FMCG,,,5,true,,"Rolling out eB2B ordering for kirana retailers",Wei Lin Tan,Head of Digital Commerce,weilin.tan@example.com
+Orchard Grove Juices,Food and Beverage,610,198000,6,true,880,"Distribution expansion across two new markets announced",Fatima Nasser,Chief Sales Officer,f.nasser@example.com
+Orchard Grove Juices,Food and Beverage,,,,,,,Daniel Okoro,Trade Marketing Director,d.okoro@example.com
+Clearwater Home Care,Personal Care,95,8500,1,false,42,"Single market, small distributor base",Ivan Petrov,Owner,ivan@example.com

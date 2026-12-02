@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prospector"
+version = "0.1.0"
+description = "AI-assisted SDR workflow: score accounts against a written ICP, draft grounded outreach, review it, export to a sequencer"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Raktim Chandra", email = "raktimchandra26@gmail.com" }]
+dependencies = ["PyYAML>=6.0"]
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40", "openai>=1.40"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+prospector = "prospector.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["prospector*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

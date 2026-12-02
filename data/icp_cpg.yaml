@@ -1,0 +1,60 @@
+# The built-in CPG profile, written out so it can be edited without touching code.
+# Weights are relative, not percentages. Change them and re-run `score --explain`
+# to see which accounts move; that is the intended workflow.
+name: "CPG / FMCG enterprise - AI route-to-market"
+description: >
+  Manufacturers selling through fragmented general trade, where secondary-sales
+  visibility and distributor execution are the constraint on growth.
+tier_1_min: 0.75
+tier_2_min: 0.50
+criteria:
+  - key: industry
+    label: Industry
+    match: any_of
+    target: [cpg, fmcg, food and beverage, personal care, confectionery]
+    weight: 3.0
+    disqualifying: true
+    rationale: Built for CPG route-to-market; adjacent industries need a different story.
+  - key: distributor_count
+    label: Distributor network size
+    match: at_least
+    target: 200
+    weight: 3.0
+    rationale: Below a few hundred distributors, spreadsheets still work and there is no urgency.
+  - key: outlet_reach
+    label: Retail outlets served
+    match: at_least
+    target: 50000
+    weight: 2.5
+    rationale: Best available proxy for general-trade fragmentation.
+  - key: markets
+    label: Operating markets
+    match: at_least
+    target: 3
+    weight: 1.5
+    rationale: Multi-market operators feel inconsistent RTM execution most sharply.
+  - key: existing_sfa
+    label: Existing SFA/DMS in place
+    match: is_true
+    target: true
+    weight: 2.0
+    rationale: An incumbent system proves budget and mandate exist; low adoption is the opening.
+  - key: notes
+    label: Stated growth or digitisation priority
+    match: contains_any
+    target:
+      - digital transformation
+      - route to market
+      - distribution expansion
+      - sales uplift
+      - general trade
+      - modern trade
+      - eb2b
+    weight: 2.0
+    rationale: A public commitment gives the first email a reason to exist.
+  - key: revenue_usd_mn
+    label: Revenue scale
+    match: at_least
+    target: 250
+    weight: 1.0
+    rationale: Weighted low on purpose - scale qualifies deal size, not pain.
